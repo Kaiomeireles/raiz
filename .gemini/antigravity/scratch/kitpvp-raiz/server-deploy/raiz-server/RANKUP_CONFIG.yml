@@ -1,0 +1,24 @@
+# Configuração Sugerida para Rankup3
+
+ranks:
+  membro:
+    next: vip
+    cost: 10000
+    requirements:
+      money: 10000
+    commands:
+      - "lp user {player} parent add vip"
+      - "broadcast &a{player} subiu para o rank &b&lVIP!"
+  vip:
+    next: mvp
+    cost: 50000
+    requirements:
+      money: 50000
+    commands:
+      - "lp user {player} parent add mvp"
+      - "broadcast &a{player} subiu para o rank &c&lMVP!"
+
+# Mensagens Premium
+messages:
+  rankup-success: "&a&lRANK UP! &7Você agora é {rank}."
+  insufficient-money: "&cVocê precisa de &e{cost} &cpara upar."

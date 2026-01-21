@@ -1,0 +1,37 @@
+groups:
+  MEMBRO:
+    options:
+      default: true
+      prefix: '&7[Membro] '
+    permissions:
+    - essentials.spawn
+    - essentials.msg
+    - essentials.tpaccept
+    - essentials.tpdeny
+    - kitpvp.kit.*
+  VIP:
+    inheritance:
+    - MEMBRO
+    options:
+      prefix: '&b[VIP] '
+    permissions:
+    - essentials.chat.color
+  MVP:
+    inheritance:
+    - VIP
+    options:
+      prefix: '&c[MVP] '
+    permissions:
+    - essentials.sethome.multiple.3
+  ADMIN:
+    options:
+      prefix: '&4[Admin] '
+    permissions:
+    - '*'
+  MASTER:
+    options:
+      prefix: '&6[Master] '
+    permissions:
+    - '*'
+schema-version: 1
+users: {}

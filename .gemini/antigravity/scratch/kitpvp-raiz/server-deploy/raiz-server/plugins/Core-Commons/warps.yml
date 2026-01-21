@@ -1,0 +1,22 @@
+warps:
+  spawn:
+    world: world
+    x: 660.4966614711801
+    y: 4.0
+    z: -245.10573597478205
+    yaw: -0.15000178
+    pitch: -3.4500012
+  mina:
+    world: mina
+    x: -12.34406775989432
+    y: 4.0
+    z: 6.667858230647123
+    yaw: 0.44992396
+    pitch: -6.2999144
+  minapvp:
+    world: minapvp
+    x: 1.5
+    y: 4.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
